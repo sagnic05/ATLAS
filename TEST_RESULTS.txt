@@ -1,0 +1,16 @@
+ok 1 - same seed, same map
+ok 2 - elevation normalised
+ok 3 - rivers only flow downhill
+ok 4 - import validation
+ok 5 - view and edits survive a JSON round trip
+ok 6 - first-release files still load; bad palette rejected
+ok 7 - 12 presets give 12 different terrains or climates
+ok 8 - lake and island counting
+ok 9 - annotations survive a JSON round trip
+ok 10 - V3 files import; bad annotations rejected
+ok 11 - undo and redo cover annotations and terrain
+ok 12 - camera rotation is continuous and wraps
+ok 13 - labels behind a ridge are hidden
+ok 14 - save migration copies once and fails loudly
+# pass 14
+# fail 0
